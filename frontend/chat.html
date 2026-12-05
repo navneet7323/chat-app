@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Group Chat</title>
+
+  <link
+    rel="stylesheet"
+    href="css/chat.css"
+  >
+
+</head>
+
+
+<body>
+
+  <div class="chat-app">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+      <div class="sidebar-header">
+
+        <h2>Group Chat</h2>
+
+        <button id="logoutButton">
+          Logout
+        </button>
+
+      </div>
+
+
+      <div class="user-info">
+
+        <p>
+          Logged in as:
+        </p>
+
+        <strong id="currentUserName">
+          User
+        </strong>
+
+      </div>
+
+
+      <div class="conversation-section">
+
+        <h3>
+          Conversations
+        </h3>
+
+        <div id="conversationList">
+        </div>
+
+      </div>
+
+    </aside>
+
+
+    <!-- CHAT AREA -->
+
+    <main class="chat-area">
+
+
+      <div class="chat-header">
+
+        <h2 id="chatTitle">
+          Select a conversation
+        </h2>
+
+        <p id="connectionStatus">
+          Connecting...
+        </p>
+
+      </div>
+
+
+      <div
+        id="messageContainer"
+        class="message-container"
+      >
+      </div>
+
+
+      <form
+        id="messageForm"
+        class="message-form"
+      >
+
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Type a message..."
+          autocomplete="off"
+        >
+
+        <button type="submit">
+          Send
+        </button>
+
+      </form>
+
+
+    </main>
+
+  </div>
+
+
+  <!-- Socket.IO -->
+
+  <script src="http://localhost:5000/socket.io/socket.io.js"></script>
+
+  <script src="js/chat.js"></script>
+
+</body>
+
+</html>
